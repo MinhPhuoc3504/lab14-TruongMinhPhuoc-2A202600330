@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": "Agent_V2_Optimized",
+    "total": 53,
+    "passed": 48,
+    "failed": 5,
+    "pass_rate": 0.9057,
+    "total_time_sec": 77.57,
+    "timestamp": "2026-04-21 14:48:33"
+  },
+  "metrics": {
+    "avg_score": 4.5094,
+    "hit_rate": 0.8302,
+    "mrr": 0.7579,
+    "faithfulness": 0.7283,
+    "relevancy": 0.7396,
+    "agreement_rate": 0.9434,
+    "avg_latency_sec": 1.5691,
+    "total_tokens": 25844,
+    "total_cost_usd": 0.0101,
+    "cost_per_case_usd": 0.000191
+  },
+  "regression": {
+    "v1_avg_score": 4.3868,
+    "v2_avg_score": 4.5094,
+    "delta_score": 0.1226,
+    "release_decision": "APPROVE",
+    "release_reason": "V2 cai thien (score_delta=+0.1226, hit_delta=+0.0000)"
+  }
+}

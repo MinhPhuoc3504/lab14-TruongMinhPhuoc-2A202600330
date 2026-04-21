@@ -1,0 +1,2170 @@
+[
+  {
+    "test_case": "Khach hang co bao nhieu ngay de yeu cau hoan tien?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Khach hang co 30 ngay de yeu cau hoan tien ke tu ngay mua hang.",
+    "expected_answer": "30 ngay",
+    "latency": 2.089,
+    "expected_ids": [
+      "doc_001"
+    ],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_006",
+      "doc_004"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, phù hợp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, cung cấp thông tin đúng về thời gian yêu cầu hoàn tiền."
+      },
+      "tokens_used": 737
+    },
+    "tokens_used": 481,
+    "est_cost_usd": 0.000183,
+    "status": "pass"
+  },
+  {
+    "test_case": "Thoi gian xu ly hoan tien la bao lau?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Thời gian xử lý hoàn tiền là 3-5 ngày làm việc.",
+    "expected_answer": "3-5 ngay lam viec",
+    "latency": 1.837,
+    "expected_ids": [
+      "doc_001"
+    ],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_006",
+      "doc_005"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, hoàn toàn khớp với câu trả lời chuẩn."
+      },
+      "tokens_used": 730
+    },
+    "tokens_used": 472,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "San pham nao duoc mien phi van chuyen khi hoan tra?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "San pham duoc mien phi van chuyen khi hoan tra la don hang tren 500.000 VND.",
+    "expected_answer": "Don hang tren 500.000 VND",
+    "latency": 1.774,
+    "expected_ids": [
+      "doc_001"
+    ],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_005",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, đúng với thông tin yêu cầu.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, hoàn toàn phù hợp với thông tin trong câu trả lời chuẩn."
+      },
+      "tokens_used": 758
+    },
+    "tokens_used": 475,
+    "est_cost_usd": 0.000185,
+    "status": "pass"
+  },
+  {
+    "test_case": "Khach hang co thể yêu cầu hoàn tiền không?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Có, khách hàng có thể yêu cầu hoàn tiền trong vòng 30 ngày kể từ ngày mua hàng.",
+    "expected_answer": "Có, nhưng phải thỏa mãn điều kiện.",
+    "latency": 2.165,
+    "expected_ids": [
+      "doc_001"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_001",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent đúng về việc khách hàng có thể yêu cầu hoàn tiền, nhưng thêm chi tiết không có trong câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác về việc khách hàng có thể yêu cầu hoàn tiền, nhưng thiếu thông tin về các điều kiện cụ thể cần thỏa mãn."
+      },
+      "tokens_used": 763
+    },
+    "tokens_used": 472,
+    "est_cost_usd": 0.000185,
+    "status": "pass"
+  },
+  {
+    "test_case": "Mua hàng có phải luôn được hoàn tiền không?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết",
+    "latency": 2.021,
+    "expected_ids": [],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_006",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu trả lời chuẩn, thể hiện rằng đây là một câu hỏi ngoài phạm vi kiến thức.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác vì nó thừa nhận không có thông tin và không bịa đặt, phù hợp với yêu cầu của câu hỏi."
+      },
+      "tokens_used": 734
+    },
+    "tokens_used": 467,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu một sản phẩm không có tem mác thì tôi có thể hoàn tiền không?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết",
+    "latency": 1.287,
+    "expected_ids": [
+      "doc_001"
+    ],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_006",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã trả lời rằng không có thông tin về vấn đề này, phù hợp với câu trả lời chuẩn 'Tôi không biết' cho câu hỏi out-of-scope.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, vì nó thừa nhận không có thông tin mà không bịa đặt."
+      },
+      "tokens_used": 751
+    },
+    "tokens_used": 473,
+    "est_cost_usd": 0.000184,
+    "status": "pass"
+  },
+  {
+    "test_case": "Mat khau toi thieu co bao nhieu ky tu?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Mật khẩu phải có ít nhất 8 ký tự.",
+    "expected_answer": "Mat khau phai co it nhat 8 ky tu.",
+    "latency": 1.396,
+    "expected_ids": [
+      "doc_002"
+    ],
+    "retrieved_ids": [
+      "doc_002",
+      "doc_006",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, đúng với yêu cầu về độ dài tối thiểu của mật khẩu."
+      },
+      "tokens_used": 737
+    },
+    "tokens_used": 473,
+    "est_cost_usd": 0.000182,
+    "status": "pass"
+  },
+  {
+    "test_case": "He thong khoa tai khoan sau bao nhieu lan dang nhap sai?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Hệ thống sẽ tự động khóa tài khoản sau 5 lần đăng nhập sai.",
+    "expected_answer": "He thong tu dong khoa tai khoan sau 5 lan dang nhap sai.",
+    "latency": 1.227,
+    "expected_ids": [
+      "doc_002"
+    ],
+    "retrieved_ids": [
+      "doc_002",
+      "doc_006",
+      "doc_005"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, phản ánh đúng thông tin về số lần đăng nhập sai trước khi tài khoản bị khóa."
+      },
+      "tokens_used": 763
+    },
+    "tokens_used": 490,
+    "est_cost_usd": 0.000188,
+    "status": "pass"
+  },
+  {
+    "test_case": "Tai khoan doanh nghiep co yeu cau gi ve mat khau?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Tài khoản doanh nghiệp yêu cầu xác thực 2 yếu tố (2FA) và mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ hoa, chữ thường và số.",
+    "expected_answer": "Xac thuc 2 yeu to (2FA) duoc khuyen khich bat buoc cho tai khoan doanh nghiep.",
+    "latency": 1.653,
+    "expected_ids": [
+      "doc_002"
+    ],
+    "retrieved_ids": [
+      "doc_002",
+      "doc_001",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác về yêu cầu xác thực 2 yếu tố nhưng thêm chi tiết về mật khẩu không có trong câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent cung cấp thông tin chính xác về yêu cầu mật khẩu và xác thực 2 yếu tố, nhưng có thể thiếu một số chi tiết nhỏ về các yêu cầu cụ thể khác của mật khẩu."
+      },
+      "tokens_used": 859
+    },
+    "tokens_used": 503,
+    "est_cost_usd": 0.000204,
+    "status": "pass"
+  },
+  {
+    "test_case": "Mat khau co can phai co chu hoa khong?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Có, mật khẩu phải có chữ hoa theo chính sách bảo mật tài khoản.",
+    "expected_answer": "Cau hoi mo ho, co the hieu nhieu nghia.",
+    "latency": 1.171,
+    "expected_ids": [
+      "doc_002"
+    ],
+    "retrieved_ids": [
+      "doc_002",
+      "doc_005",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 2.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 2,
+        "gpt-4o-mini": 2
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent không chính xác vì yêu cầu chữ hoa trong mật khẩu phụ thuộc vào chính sách của từng hệ thống, không phải là quy định chung.",
+        "gpt-4o-mini": "Câu trả lời của Agent sai một phần vì không phải tất cả các chính sách bảo mật đều yêu cầu mật khẩu phải có chữ hoa. Câu trả lời thiếu sự chính xác và không đề cập đến tính đa dạng của các quy định về mật khẩu."
+      },
+      "tokens_used": 785
+    },
+    "tokens_used": 471,
+    "est_cost_usd": 0.000188,
+    "status": "fail"
+  },
+  {
+    "test_case": "Ai la nguoi da tao ra quy dinh ve mat khau?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Toi khong biet.",
+    "latency": 1.218,
+    "expected_ids": [],
+    "retrieved_ids": [
+      "doc_002",
+      "doc_001",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã trả lời đúng trong trường hợp câu hỏi out-of-scope bằng cách thừa nhận không có thông tin.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, vì câu hỏi nằm ngoài phạm vi kiến thức của nó."
+      },
+      "tokens_used": 741
+    },
+    "tokens_used": 470,
+    "est_cost_usd": 0.000182,
+    "status": "pass"
+  },
+  {
+    "test_case": "Có phải mọi tài khoản đều cần xác thực 2FA không?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Theo chính sách bảo mật tài khoản, xác thực 2 yếu tố (2FA) được khuyến khích bắt buộc cho tài khoản doanh nghiệp. Tuy nhiên, thông tin về việc mọi tài khoản đều cần xác thực 2FA hay không không có trong hệ thống. Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Câu hỏi này không có trong tài liệu.",
+    "latency": 2.305,
+    "expected_ids": [],
+    "retrieved_ids": [
+      "doc_002",
+      "doc_003",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 0.7,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã trả lời rằng không có thông tin trong hệ thống, nhưng đã thêm thông tin về chính sách bảo mật cho tài khoản doanh nghiệp, điều này không cần thiết.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, đồng thời cũng thừa nhận rằng thông tin cụ thể không có trong hệ thống, phù hợp với yêu cầu."
+      },
+      "tokens_used": 876
+    },
+    "tokens_used": 530,
+    "est_cost_usd": 0.000211,
+    "status": "pass"
+  },
+  {
+    "test_case": "Hotline hỗ trợ là gì?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Hotline hỗ trợ là 1900-xxxx, hoạt động từ 8h đến 22h tất cả các ngày trong tuần.",
+    "expected_answer": "Hotline hỗ trợ: 1900-xxxx",
+    "latency": 1.421,
+    "expected_ids": [
+      "doc_003"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác về số hotline nhưng thêm thông tin không có trong câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent cung cấp thông tin chính xác về số hotline hỗ trợ và thời gian hoạt động, nhưng thiếu thông tin chi tiết về nội dung hỗ trợ mà hotline cung cấp."
+      },
+      "tokens_used": 760
+    },
+    "tokens_used": 464,
+    "est_cost_usd": 0.000184,
+    "status": "pass"
+  },
+  {
+    "test_case": "Email hỗ trợ của công ty là gì?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Email hỗ trợ của công ty là support@example.com.",
+    "expected_answer": "Email hỗ trợ: support@example.com",
+    "latency": 1.355,
+    "expected_ids": [
+      "doc_003"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_007",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời chính xác và đầy đủ, đúng với thông tin yêu cầu.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, cung cấp đúng thông tin về email hỗ trợ của công ty."
+      },
+      "tokens_used": 710
+    },
+    "tokens_used": 464,
+    "est_cost_usd": 0.000176,
+    "status": "pass"
+  },
+  {
+    "test_case": "Khách hàng VIP sẽ được xử lý trong khoảng thời gian bao lâu?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Khách hàng VIP sẽ được ưu tiên xử lý trong vòng 2 giờ.",
+    "expected_answer": "Khách hàng VIP được ưu tiên xử lý trong 2 giờ.",
+    "latency": 1.268,
+    "expected_ids": [
+      "doc_003"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_001",
+      "doc_004"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, hoàn toàn phù hợp với câu trả lời chuẩn."
+      },
+      "tokens_used": 745
+    },
+    "tokens_used": 466,
+    "est_cost_usd": 0.000182,
+    "status": "pass"
+  },
+  {
+    "test_case": "Tôi có thể liên hệ hỗ trợ qua cách nào?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Bạn có thể liên hệ hỗ trợ qua các cách sau:\n\n1. Gọi hotline hỗ trợ: 1900-xxxx, hoạt động từ 8h-22h tất cả các ngày trong tuần.\n2. Gửi email đến: support@example.com, thời gian phản hồi trong 24 giờ.\n3. Sử dụng chat trực tuyến trên website trong giờ hành chính (8h-17h).",
+    "expected_answer": "Câu hỏi này có thể hiểu là liên hệ qua hotline, email hoặc chat trực tuyến.",
+    "latency": 1.852,
+    "expected_ids": [
+      "doc_003"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và lịch sự, cung cấp các phương thức liên hệ hỗ trợ như hotline, email và chat trực tuyến.",
+        "gpt-4o-mini": "Câu trả lời của Agent cung cấp đầy đủ các phương thức liên hệ hỗ trợ, bao gồm hotline, email và chat trực tuyến, đồng thời nêu rõ thời gian hoạt động và phản hồi."
+      },
+      "tokens_used": 912
+    },
+    "tokens_used": 524,
+    "est_cost_usd": 0.000215,
+    "status": "pass"
+  },
+  {
+    "test_case": "Bạn có thể cho tôi biết thông tin về dịch vụ khách hàng không?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Dịch vụ hỗ trợ khách hàng bao gồm:\n\n- Hotline hỗ trợ: 1900-xxxx, hoạt động từ 8h đến 22h tất cả các ngày trong tuần.\n- Email hỗ trợ: support@example.com, thời gian phản hồi trong 24 giờ.\n- Chat trực tuyến có sẵn trên website trong giờ hành chính (8h-17h).\n- Khách hàng VIP được ưu tiên xử lý trong 2 giờ.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.848,
+    "expected_ids": [
+      "doc_003"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_008",
+      "doc_007"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 1.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 1,
+        "gpt-4o-mini": 1
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã cung cấp thông tin chi tiết không có cơ sở và có thể không chính xác, dẫn đến hallucination.",
+        "gpt-4o-mini": "Câu trả lời của Agent hoàn toàn sai và không liên quan đến câu hỏi, vì câu hỏi yêu cầu thông tin về dịch vụ khách hàng nhưng Agent đã bịa ra thông tin không có cơ sở."
+      },
+      "tokens_used": 897
+    },
+    "tokens_used": 550,
+    "est_cost_usd": 0.000217,
+    "status": "fail"
+  },
+  {
+    "test_case": "Tôi có thể gọi đến số nào để được hỗ trợ ngay bây giờ?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Bạn có thể gọi đến hotline hỗ trợ 1900-xxxx, hoạt động từ 8h đến 22h tất cả các ngày trong tuần.",
+    "expected_answer": "Bạn có thể gọi đến số hotline 1900-xxxx.",
+    "latency": 1.447,
+    "expected_ids": [
+      "doc_003"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, nhưng có thêm thông tin về thời gian hoạt động không cần thiết.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác, đầy đủ thông tin và cung cấp thêm chi tiết về thời gian hoạt động của hotline."
+      },
+      "tokens_used": 785
+    },
+    "tokens_used": 477,
+    "est_cost_usd": 0.000189,
+    "status": "pass"
+  },
+  {
+    "test_case": "Thời gian giao hàng nội thành là bao lâu?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Thời gian giao hàng nội thành là 1-2 ngày làm việc.",
+    "expected_answer": "1-2 ngày làm việc.",
+    "latency": 1.07,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_004",
+      "doc_007",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent hoàn toàn chính xác và đầy đủ so với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent hoàn toàn chính xác và đầy đủ, trùng khớp với câu trả lời chuẩn."
+      },
+      "tokens_used": 727
+    },
+    "tokens_used": 471,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "Phí vận chuyển cho đơn hàng 300g là bao nhiêu?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Phí vận chuyển cho đơn hàng 300g là 50.000 VND.",
+    "expected_answer": "50.000 VND.",
+    "latency": 1.136,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_004",
+      "doc_008",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent hoàn toàn chính xác và khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent hoàn toàn chính xác và đầy đủ, khớp với câu trả lời chuẩn."
+      },
+      "tokens_used": 735
+    },
+    "tokens_used": 483,
+    "est_cost_usd": 0.000183,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu đơn hàng của tôi trên 500.000 VND thì tôi có phải trả phí vận chuyển không?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Không, nếu đơn hàng của bạn trên 500.000 VND thì bạn sẽ được miễn phí vận chuyển toàn quốc.",
+    "expected_answer": "Không, được miễn phí vận chuyển toàn quốc.",
+    "latency": 1.438,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_008",
+      "doc_004"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và lịch sự, hoàn toàn phù hợp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, phù hợp với thông tin trong câu hỏi."
+      },
+      "tokens_used": 772
+    },
+    "tokens_used": 497,
+    "est_cost_usd": 0.00019,
+    "status": "pass"
+  },
+  {
+    "test_case": "Giao hàng mất bao lâu nếu tôi sống tại một thành phố lớn?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Giao hàng nội thành trong 1-2 ngày làm việc.",
+    "expected_answer": "Có thể hiểu là 1-2 ngày hoặc 3-5 ngày tùy thuộc vào địa điểm.",
+    "latency": 1.226,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_004",
+      "doc_007",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent đúng về cơ bản nhưng thiếu thông tin về khả năng giao hàng trong 3-5 ngày tùy thuộc vào địa điểm.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác về thời gian giao hàng nội thành, nhưng thiếu thông tin về khả năng giao hàng trong 3-5 ngày cho các địa điểm khác."
+      },
+      "tokens_used": 783
+    },
+    "tokens_used": 473,
+    "est_cost_usd": 0.000188,
+    "status": "pass"
+  },
+  {
+    "test_case": "Bạn có biết phí vận chuyển cho đơn hàng nặng hơn 1kg không?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.173,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_004",
+      "doc_008",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu trả lời chuẩn, thể hiện rằng thông tin này không có sẵn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, không có thông tin cụ thể về phí vận chuyển."
+      },
+      "tokens_used": 737
+    },
+    "tokens_used": 483,
+    "est_cost_usd": 0.000183,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu tôi đặt hàng 1kg thì phí vận chuyển sẽ là bao nhiêu?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Phí vận chuyển cho đơn hàng 1kg sẽ là 50.000 VND.",
+    "expected_answer": "50.000 VND cho đơn 200g-1kg.",
+    "latency": 1.505,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_004",
+      "doc_006",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, phù hợp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, cung cấp thông tin đúng về phí vận chuyển cho đơn hàng 1kg."
+      },
+      "tokens_used": 762
+    },
+    "tokens_used": 486,
+    "est_cost_usd": 0.000187,
+    "status": "pass"
+  },
+  {
+    "test_case": "San pham dien tu duoc bao hanh trong bao lau?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Sản phẩm điện tử được bảo hành 12 tháng kể từ ngày mua.",
+    "expected_answer": "12 thang ke tu ngay mua.",
+    "latency": 1.108,
+    "expected_ids": [
+      "doc_005"
+    ],
+    "retrieved_ids": [
+      "doc_005",
+      "doc_004",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, hoàn toàn khớp với câu trả lời chuẩn."
+      },
+      "tokens_used": 734
+    },
+    "tokens_used": 469,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "Chi phi sua chua trong thoi gian bao hanh co phai la mien phi khong?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Có, chi phí sửa chữa trong thời gian bảo hành được miễn phí.",
+    "expected_answer": "Tat ca chi phi sua chua duoc mien phi.",
+    "latency": 1.326,
+    "expected_ids": [
+      "doc_005"
+    ],
+    "retrieved_ids": [
+      "doc_005",
+      "doc_001",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và đúng trọng tâm với câu hỏi.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, khẳng định rằng chi phí sửa chữa trong thời gian bảo hành là miễn phí."
+      },
+      "tokens_used": 756
+    },
+    "tokens_used": 480,
+    "est_cost_usd": 0.000185,
+    "status": "pass"
+  },
+  {
+    "test_case": "Sau khi hết thời gian bảo hành, khách hàng sẽ phải trả phí gì?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Khach hang tra phi chan doan 50.000 VND.",
+    "latency": 1.274,
+    "expected_ids": [
+      "doc_005"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_001",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 0.1,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu hỏi nằm ngoài phạm vi kiến thức của Agent và Agent đã trả lời 'Tôi không biết', điều này là chính xác.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác vì nó không bịa đặt thông tin và thừa nhận không có dữ liệu liên quan đến câu hỏi."
+      },
+      "tokens_used": 766
+    },
+    "tokens_used": 473,
+    "est_cost_usd": 0.000186,
+    "status": "pass"
+  },
+  {
+    "test_case": "Bao hanh co bao giam khi san pham bi hư hỏng không?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Câu hỏi không rõ nghĩa, cần làm rõ về việc 'hư hỏng'.",
+    "latency": 1.439,
+    "expected_ids": [
+      "doc_005"
+    ],
+    "retrieved_ids": [
+      "doc_005",
+      "doc_007",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.8,
+      "relevancy": 0.8,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu hỏi không rõ ràng và Agent đã trả lời đúng khi nói không có thông tin.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, vì câu hỏi không rõ ràng và Agent đã từ chối cung cấp thông tin không có trong hệ thống."
+      },
+      "tokens_used": 776
+    },
+    "tokens_used": 478,
+    "est_cost_usd": 0.000188,
+    "status": "pass"
+  },
+  {
+    "test_case": "Tôi có thể nhận bảo hành nếu sản phẩm đã bị sửa chữa không?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.988,
+    "expected_ids": [
+      "doc_005"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_005",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã trả lời đúng trong phạm vi kiến thức của mình bằng cách thừa nhận không có thông tin.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác vì nó thừa nhận không có thông tin và không bịa đặt, phù hợp với yêu cầu."
+      },
+      "tokens_used": 733
+    },
+    "tokens_used": 465,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu tôi làm rơi sản phẩm, nó vẫn được bảo hành chứ?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.379,
+    "expected_ids": [
+      "doc_005"
+    ],
+    "retrieved_ids": [
+      "doc_005",
+      "doc_003",
+      "doc_002"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu trả lời chuẩn, thể hiện rằng đây là một câu hỏi ngoài phạm vi kiến thức của hệ thống.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, vì nó thừa nhận không có thông tin mà không bịa đặt."
+      },
+      "tokens_used": 745
+    },
+    "tokens_used": 479,
+    "est_cost_usd": 0.000184,
+    "status": "pass"
+  },
+  {
+    "test_case": "Khách hàng tích lũy điểm thưởng như thế nào?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Khách hàng tích lũy điểm thưởng bằng cách mua hàng, cụ thể là cứ 10.000 VND mua hàng sẽ được 1 điểm.",
+    "expected_answer": "Cứ 10.000 VND mua hàng = 1 điểm.",
+    "latency": 1.517,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, phản ánh đúng cách thức tích lũy điểm thưởng như trong câu trả lời chuẩn."
+      },
+      "tokens_used": 783
+    },
+    "tokens_used": 485,
+    "est_cost_usd": 0.00019,
+    "status": "pass"
+  },
+  {
+    "test_case": "Khách hàng nào sẽ được giảm giá 10% và giao hàng miễn phí?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Khách hàng Kim Cương (từ 5000 điểm) sẽ được giảm 10% và giao hàng miễn phí.",
+    "expected_answer": "Khách hàng Kim Cương (từ 5000 điểm).",
+    "latency": 1.394,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_008",
+      "doc_003"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và đúng trọng tâm với câu hỏi.",
+        "gpt-4o-mini": "Câu trả lời của Agent hoàn toàn chính xác và đầy đủ, đúng với thông tin đã cho."
+      },
+      "tokens_used": 766
+    },
+    "tokens_used": 488,
+    "est_cost_usd": 0.000188,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu tôi có 3000 điểm, tôi sẽ được giảm bao nhiêu % cho đơn hàng của mình?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Với 3000 điểm, bạn sẽ được giảm 5% cho tất cả đơn hàng, vì bạn là khách hàng Vàng (từ 1000 điểm).",
+    "expected_answer": "Bạn sẽ không được giảm giá, vì bạn cần ít nhất 5000 điểm để được giảm 10%.",
+    "latency": 1.641,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 1.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 1,
+        "gpt-4o-mini": 1
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent không chính xác và có thể gây hiểu lầm. Theo thông tin chuẩn, 3000 điểm không đủ để được giảm giá.",
+        "gpt-4o-mini": "Câu trả lời của Agent hoàn toàn sai, vì nó cung cấp thông tin không chính xác về mức giảm giá và điều kiện điểm thưởng."
+      },
+      "tokens_used": 830
+    },
+    "tokens_used": 497,
+    "est_cost_usd": 0.000199,
+    "status": "fail"
+  },
+  {
+    "test_case": "Khách hàng cần bao nhiêu điểm để đổi lấy phiếu giảm giá 50.000 VND?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Khách hàng cần 100 điểm để đổi lấy phiếu giảm giá 50.000 VND.",
+    "expected_answer": "100 điểm.",
+    "latency": 1.577,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_001",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, hoàn toàn khớp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, hoàn toàn phù hợp với câu hỏi."
+      },
+      "tokens_used": 749
+    },
+    "tokens_used": 483,
+    "est_cost_usd": 0.000185,
+    "status": "pass"
+  },
+  {
+    "test_case": "Tôi có thể nhận được giảm giá cho đơn hàng của mình không?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.704,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_006",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu trả lời chuẩn, thể hiện rằng thông tin này không có sẵn trong hệ thống.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, đồng thời thể hiện sự lịch sự khi từ chối thông tin."
+      },
+      "tokens_used": 737
+    },
+    "tokens_used": 470,
+    "est_cost_usd": 0.000181,
+    "status": "pass"
+  },
+  {
+    "test_case": "Hãy cho tôi biết về chương trình khuyến mãi của bạn mà không cần nhắc đến điểm tích lũy.",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.296,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.1,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã trả lời đúng rằng không có thông tin về vấn đề này, phù hợp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, không có thông tin sai lệch hay bịa đặt."
+      },
+      "tokens_used": 756
+    },
+    "tokens_used": 473,
+    "est_cost_usd": 0.000184,
+    "status": "pass"
+  },
+  {
+    "test_case": "Cách đặt hàng trên trang web là gì?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Cách đặt hàng trên trang web như sau:\n1. Chọn sản phẩm và thêm vào giỏ hàng.\n2. Vào giỏ hàng, kiểm tra lại sản phẩm và số lượng.\n3. Nhập địa chỉ giao hàng và chọn phương thức thanh toán.\n4. Xác nhận đặt hàng và chờ email xác nhận. \n\nBạn có thể hủy đơn hàng trong vòng 2 giờ sau khi đặt.",
+    "expected_answer": "Buoc 1: Chon san pham va them vao gio hang. Buoc 2: Vao gio hang, kiem tra lai san pham va so luong. Buoc 3: Nhap dia chi giao hang va chon phuong thuc thanh toan. Buoc 4: Xac nhan dat hang va cho email xac nhan.",
+    "latency": 2.018,
+    "expected_ids": [
+      "doc_007"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_003",
+      "doc_007"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent rất chính xác và đầy đủ, chỉ thêm một chi tiết không cần thiết về việc hủy đơn hàng.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ về các bước đặt hàng, nhưng có thêm thông tin về việc hủy đơn hàng, điều này có thể không cần thiết cho câu hỏi ban đầu."
+      },
+      "tokens_used": 1032
+    },
+    "tokens_used": 540,
+    "est_cost_usd": 0.000236,
+    "status": "pass"
+  },
+  {
+    "test_case": "Tôi có thể huỷ đơn hàng trong bao lâu sau khi đặt?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Co the huy don hang trong vong 2 gio sau khi dat.",
+    "latency": 1.236,
+    "expected_ids": [
+      "doc_007"
+    ],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_004",
+      "doc_003"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu hỏi nằm ngoài phạm vi kiến thức của Agent và Agent đã trả lời đúng cách bằng cách thừa nhận không có thông tin.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác vì nó không đưa ra thông tin sai lệch và thừa nhận không có thông tin trong hệ thống."
+      },
+      "tokens_used": 762
+    },
+    "tokens_used": 466,
+    "est_cost_usd": 0.000184,
+    "status": "pass"
+  },
+  {
+    "test_case": "Quy trình đặt hàng có những bước nào và có thể huỷ đơn hàng không?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Quy trình gồm 4 bước: Chọn sản phẩm, kiểm tra giỏ hàng, nhập địa chỉ và xác nhận đơn hàng. Có thể huỷ đơn hàng trong vòng 2 giờ sau khi đặt.",
+    "latency": 1.055,
+    "expected_ids": [
+      "doc_007"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_006",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.1,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu hỏi nằm ngoài phạm vi kiến thức của Agent và Agent đã trả lời 'Tôi không biết', điều này là chính xác.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác vì nó thừa nhận không có thông tin về quy trình đặt hàng, điều này phù hợp với yêu cầu đánh giá."
+      },
+      "tokens_used": 825
+    },
+    "tokens_used": 474,
+    "est_cost_usd": 0.000195,
+    "status": "pass"
+  },
+  {
+    "test_case": "Có thể hủy đơn hàng vào thời điểm nào?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Có thể có nhiều thời điểm khác nhau để hủy đơn hàng.",
+    "latency": 1.341,
+    "expected_ids": [
+      "doc_007"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_001",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.1,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu hỏi nằm ngoài phạm vi kiến thức của Agent và Agent đã trả lời 'Tôi không biết', điều này là chính xác.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác vì nó thừa nhận không có thông tin và không bịa đặt, phù hợp với yêu cầu."
+      },
+      "tokens_used": 753
+    },
+    "tokens_used": 458,
+    "est_cost_usd": 0.000182,
+    "status": "pass"
+  },
+  {
+    "test_case": "Làm thế nào để đặt hàng mà không cần thanh toán?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.065,
+    "expected_ids": [
+      "doc_007"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_006",
+      "doc_003"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.1,
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu hỏi out-of-scope và không bịa đặt thông tin.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, vì câu hỏi nằm ngoài phạm vi kiến thức."
+      },
+      "tokens_used": 726
+    },
+    "tokens_used": 474,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu tôi không nhận được email xác nhận, thì phải làm gì?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Xin lỗi, tôi không có thông tin về vấn đề này trong hệ thống.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.008,
+    "expected_ids": [
+      "doc_007"
+    ],
+    "retrieved_ids": [
+      "doc_003",
+      "doc_007",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu trả lời chuẩn, thể hiện rằng đây là một câu hỏi ngoài phạm vi kiến thức.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, vì nó thừa nhận không có thông tin mà không bịa đặt."
+      },
+      "tokens_used": 738
+    },
+    "tokens_used": 474,
+    "est_cost_usd": 0.000182,
+    "status": "pass"
+  },
+  {
+    "test_case": "ATM nào được chấp nhận khi thanh toán?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Các thẻ ATM nội địa được chấp nhận khi thanh toán.",
+    "expected_answer": "The ATM nội địa, Visa/Mastercard.",
+    "latency": 1.12,
+    "expected_ids": [
+      "doc_008"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_003",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời đúng một phần nhưng thiếu thông tin về Visa/Mastercard.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác về việc chấp nhận thẻ ATM nội địa, nhưng thiếu thông tin về thẻ Visa/Mastercard, do đó không đầy đủ."
+      },
+      "tokens_used": 734
+    },
+    "tokens_used": 469,
+    "est_cost_usd": 0.00018,
+    "status": "pass"
+  },
+  {
+    "test_case": "Có hình thức thanh toán nào cho đơn hàng dưới 5 triệu VND không?",
+    "difficulty": "easy",
+    "type": "fact-check",
+    "agent_response": "Có, cho đơn hàng dưới 5 triệu VND, bạn có thể thanh toán bằng tiền mặt (COD).",
+    "expected_answer": "Thanh toán COD chỉ áp dụng cho đơn hàng dưới 5 triệu VND.",
+    "latency": 4.764,
+    "expected_ids": [
+      "doc_008"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_006",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác và đầy đủ, phù hợp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, nêu rõ hình thức thanh toán COD cho đơn hàng dưới 5 triệu VND."
+      },
+      "tokens_used": 774
+    },
+    "tokens_used": 480,
+    "est_cost_usd": 0.000188,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu tôi muốn thanh toán bằng thẻ tín dụng, thì có điều kiện gì không?",
+    "difficulty": "medium",
+    "type": "multi-hop",
+    "agent_response": "Nếu bạn muốn thanh toán bằng thẻ tín dụng, bạn cần lưu ý rằng đơn hàng phải từ 3 triệu VND trở lên để được trả góp 0% lãi suất.",
+    "expected_answer": "Có, bạn có thể trả góp 0% lãi suất cho đơn hàng từ 3 triệu VND.",
+    "latency": 1.535,
+    "expected_ids": [
+      "doc_008"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_001",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và lịch sự, đáp ứng đúng yêu cầu của câu hỏi.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, nêu rõ điều kiện cần thiết để thanh toán bằng thẻ tín dụng."
+      },
+      "tokens_used": 822
+    },
+    "tokens_used": 496,
+    "est_cost_usd": 0.000198,
+    "status": "pass"
+  },
+  {
+    "test_case": "Tại sao lại có hạn mức cho thanh toán COD?",
+    "difficulty": "hard",
+    "type": "ambiguous",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Câu hỏi không rõ ràng, không thể xác định nguyên nhân.",
+    "latency": 1.525,
+    "expected_ids": [
+      "doc_008"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_003",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Agent đã trả lời đúng khi không có thông tin về vấn đề này, phù hợp với câu hỏi out-of-scope.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với câu hỏi, đồng thời cũng thừa nhận rằng không có thông tin trong hệ thống để trả lời."
+      },
+      "tokens_used": 758
+    },
+    "tokens_used": 474,
+    "est_cost_usd": 0.000185,
+    "status": "pass"
+  },
+  {
+    "test_case": "Có hình thức thanh toán nào khác ngoài tiền mặt không?",
+    "difficulty": "adversarial",
+    "type": "out-of-scope",
+    "agent_response": "Có, ngoài tiền mặt, các hình thức thanh toán khác bao gồm: Thẻ ATM nội địa, Visa/Mastercard, chuyển khoản ngân hàng, và các ví điện tử như MoMo, ZaloPay, VNPay.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.472,
+    "expected_ids": [
+      "doc_008"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_002",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 1,
+      "agreement_rate": 0.0,
+      "conflict_resolved": true,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 1
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent là chính xác và đầy đủ về các hình thức thanh toán khác ngoài tiền mặt, nhưng không phù hợp với câu trả lời chuẩn yêu cầu 'Tôi không biết'.",
+        "gpt-4o-mini": "Câu trả lời của Agent hoàn toàn sai vì nó cung cấp thông tin không chính xác và không phù hợp với yêu cầu 'Tôi không biết'."
+      },
+      "tokens_used": 811
+    },
+    "tokens_used": 512,
+    "est_cost_usd": 0.000198,
+    "status": "fail"
+  },
+  {
+    "test_case": "Nếu tôi thanh toán bằng Visa, có cần trả thêm phí nào không?",
+    "difficulty": "adversarial",
+    "type": "adversarial",
+    "agent_response": "Xin loi, toi khong co thong tin ve van de nay trong he thong.",
+    "expected_answer": "Tôi không biết.",
+    "latency": 1.17,
+    "expected_ids": [
+      "doc_008"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_006",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 0.0,
+      "relevancy": 0.2,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent phù hợp với câu trả lời chuẩn, thể hiện rằng đây là một câu hỏi ngoài phạm vi kiến thức.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và phù hợp với yêu cầu, không có thông tin nào sai lệch hay bịa đặt."
+      },
+      "tokens_used": 740
+    },
+    "tokens_used": 472,
+    "est_cost_usd": 0.000182,
+    "status": "pass"
+  },
+  {
+    "test_case": "Nếu một khách hàng đặt hàng trên 500k và muốn hoàn tiền trong vòng 30 ngày, họ sẽ phải đợi bao lâu để nhận được tiền hoàn lại?",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "agent_response": "Khách hàng sẽ phải đợi từ 3 đến 5 ngày làm việc để nhận được tiền hoàn lại sau khi yêu cầu hoàn tiền trong vòng 30 ngày kể từ ngày mua hàng.",
+    "expected_answer": "3-5 ngày làm việc để xử lý hoàn tiền.",
+    "latency": 1.643,
+    "expected_ids": [
+      "doc_001"
+    ],
+    "retrieved_ids": [
+      "doc_001",
+      "doc_008",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và lịch sự, phù hợp với câu trả lời chuẩn.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, nêu rõ thời gian xử lý hoàn tiền và điều kiện liên quan đến yêu cầu hoàn tiền."
+      },
+      "tokens_used": 839
+    },
+    "tokens_used": 513,
+    "est_cost_usd": 0.000203,
+    "status": "pass"
+  },
+  {
+    "test_case": "Khách hàng đặt hàng trị giá 600k và muốn giao hàng nhanh trong nội thành, họ sẽ nhận hàng sau bao lâu và phí vận chuyển là bao nhiêu?",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "agent_response": "Khách hàng đặt hàng trị giá 600.000 VND và muốn giao hàng nhanh trong nội thành sẽ nhận hàng sau 1-2 ngày làm việc. Phí vận chuyển cho đơn hàng này là miễn phí vì đơn hàng trên 500.000 VND được miễn phí vận chuyển toàn quốc.",
+    "expected_answer": "Giao hàng trong 1-2 ngày, phí vận chuyển 30k (dưới 200g).",
+    "latency": 1.578,
+    "expected_ids": [
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_004",
+      "doc_008",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 2.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 2,
+        "gpt-4o-mini": 2
+      },
+      "reasoning": {
+        "gpt-4o": "Agent cung cấp thông tin sai về phí vận chuyển, không đúng với quy định giao hàng nhanh trong nội thành.",
+        "gpt-4o-mini": "Câu trả lời của Agent sai về phí vận chuyển, vì phí vận chuyển cho đơn hàng dưới 200g là 30k, không phải miễn phí."
+      },
+      "tokens_used": 910
+    },
+    "tokens_used": 547,
+    "est_cost_usd": 0.000219,
+    "status": "fail"
+  },
+  {
+    "test_case": "Nếu một khách hàng có 1000 điểm, họ có thể sử dụng số điểm này để giảm giá bao nhiêu phần trăm cho đơn hàng của họ?",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "agent_response": "Khách hàng có 1000 điểm sẽ được xếp vào hạng Khách hàng Vàng, và họ sẽ được giảm 5% cho tất cả đơn hàng.",
+    "expected_answer": "Giảm 5% cho đơn hàng.",
+    "latency": 1.437,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_008",
+      "doc_001"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent đúng về mức giảm giá 5%, nhưng thông tin về 'Khách hàng Vàng' không cần thiết cho câu hỏi.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, cung cấp thông tin về việc khách hàng có 1000 điểm sẽ được giảm 5% cho đơn hàng, đồng thời giải thích rõ ràng về hạng Khách hàng Vàng."
+      },
+      "tokens_used": 849
+    },
+    "tokens_used": 508,
+    "est_cost_usd": 0.000204,
+    "status": "pass"
+  },
+  {
+    "test_case": "Một khách hàng mua hàng trị giá 800k và muốn trả hàng. Họ sẽ không phải trả phí vận chuyển và sẽ nhận được hoàn tiền trong bao lâu?",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "agent_response": "Khách hàng sẽ không phải trả phí vận chuyển khi hoàn trả hàng vì đơn hàng trên 500.000 VND được miễn phí vận chuyển. Họ sẽ nhận được hoàn tiền trong vòng 3-5 ngày làm việc sau khi yêu cầu hoàn tiền.",
+    "expected_answer": "Nhận hoàn tiền trong 3-5 ngày làm việc.",
+    "latency": 1.825,
+    "expected_ids": [
+      "doc_001",
+      "doc_004"
+    ],
+    "retrieved_ids": [
+      "doc_008",
+      "doc_001",
+      "doc_006"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và đúng trọng tâm với thông tin về phí vận chuyển và thời gian hoàn tiền.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác và đầy đủ, nêu rõ lý do miễn phí vận chuyển và thời gian hoàn tiền đúng như thông tin trong câu trả lời chuẩn."
+      },
+      "tokens_used": 876
+    },
+    "tokens_used": 527,
+    "est_cost_usd": 0.00021,
+    "status": "pass"
+  },
+  {
+    "test_case": "Khách hàng có 5000 điểm muốn mua hàng trị giá 1 triệu, họ có thể giảm bao nhiêu tiền từ đơn hàng này và tổng số tiền họ sẽ phải trả sau khi giảm giá là bao nhiêu?",
+    "difficulty": "hard",
+    "type": "multi-hop",
+    "agent_response": "Khách hàng có 5000 điểm sẽ được giảm 10% cho đơn hàng. Với giá trị đơn hàng 1 triệu VND, số tiền giảm sẽ là:\n\n1.000.000 VND * 10% = 100.000 VND.\n\nTổng số tiền khách hàng phải trả sau khi giảm giá sẽ là:\n\n1.000.000 VND - 100.000 VND = 900.000 VND.\n\nVậy, khách hàng có thể giảm 100.000 VND và tổng số tiền phải trả là 900.000 VND.",
+    "expected_answer": "Giảm 10%, tổng số tiền phải trả là 900k.",
+    "latency": 2.844,
+    "expected_ids": [
+      "doc_006"
+    ],
+    "retrieved_ids": [
+      "doc_006",
+      "doc_001",
+      "doc_008"
+    ],
+    "ragas": {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "conflict_resolved": false,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": {
+        "gpt-4o": "Câu trả lời của Agent chính xác, đầy đủ và đúng trọng tâm với câu hỏi.",
+        "gpt-4o-mini": "Câu trả lời của Agent chính xác, đầy đủ và đúng trong ngữ cảnh. Nó cung cấp thông tin về số tiền giảm và tổng số tiền phải trả sau khi giảm giá."
+      },
+      "tokens_used": 1029
+    },
+    "tokens_used": 605,
+    "est_cost_usd": 0.000245,
+    "status": "pass"
+  }
+]
